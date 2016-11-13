@@ -43,4 +43,9 @@ Now, switch back to the tab with the question/answer on it, and you should see a
 
 Now your instance of FDSC should be fully set up and working! If you have any troubles, ask in Charcoal HQ for advice. You can report bugs to either ArtOfCode or angussidney, or make an issue [here on GitHub](https://github.com/Charcoal-SE/Userscripts/issues).
 
+## My token was invalidated, how can I get a new one?
 
+Occasionally, your API token for FDSC may become invalidated, due to an accident. All you need to do is the following:
+
+ 1) Clear your token - see [here](http://chat.stackexchange.com/rooms/11540/conversation/reset-metasmoke-token) for instructions
+ 2) Perform the first-time setup again (explained above)
