@@ -2,8 +2,6 @@
 
 Flag Dialog Smokey Controls (or FDSC for short) lets you submit feedback to SmokeDetector based on your flags, rather than having to use the chat interface.
 
-FDSC will also automatically flag a post if 
-
 ## What do I need to use FDSC?
 
 To use FDSC, you will need to have all of the following:
