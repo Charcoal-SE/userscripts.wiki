@@ -42,10 +42,10 @@ Retrieves and caches a post from the metasmoke API.
 
 Param | Description
 ------|------------
-`ident` | *Either* the numeric post ID (must be a number, not a string), or a post URL to fetch.
+`ident` | The numeric post ID (must be a number, not a string), a post URL to fetch, an array of numeric post IDs, or an array of post URLs. The arrays can't be mixed.
 `key` | Your app's API key.
 `options` | An options object. Anything you pass here will be added to the request URL and sent to the API; you can add a filter here, for example. Add `forceReload: true` to this object to bypass caching and force a new fetch of the post.
-`callback` | A method that will be called with a `metapi.Response` object when the operation has completed. The `data` param of the `Response` object is the post requested, as returned from the MS API.
+`callback` | A method that will be called with an array of `metapi.Response` objects when the operation has completed. The `data` param of the `Response` object is the post requested, as returned from the MS API.
 
 ## `metapi.swapCodeForToken(code, key, callback)`
 Part of metasmoke OAuth. Once you have a code from the user (which is not part of metapi because every app needs to do this subtly differently), you can pass it here to exchange it for a write token.
