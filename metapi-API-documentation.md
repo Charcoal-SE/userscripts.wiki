@@ -37,6 +37,24 @@ Likewise, but with a numeric error code.
 ### `error_message`
 Ya need me to explain this?
 
+## `metapi.Filter` class
+This class is a wrapper around a metasmoke API filter. Given a list of fields you require (use fully-qualified database field names, like `posts.id`), this will construct the filter string.
+
+### `new metapi.Filter(required_fields)`
+Construct and return a filter object. `required_fields` should be an array of fields you require (again, use FQDF names). The returned object will have these properties:
+
+#### `success`
+An indicator of whether the filter could be created, or whether we're still waiting on data loading before that's possible. If `success` is `false`, you will have `error_name`, `error_message`, and `error_code` properties in addition. You can usually wait a short time and then re-call the constructor to fix issues here. If `success` is `true`, you will get the following properties:
+
+#### `filter`
+This is the filter string itself. It's already URI-encoded, so don't double-encode. Pass this as the `filter` query string parameter on requests to the metasmoke API.
+
+#### `included_fields`
+Equivalent to the `required_fields` array passed to the constructor; this is a list of fields included in the filter.
+
+#### `api_field_mappings`
+This is a dictionary of field names to bitstring indexes, which you can use to construct your own filters if you really feel like doing that. You should probably talk to someone who knows about them before you do that, though (read: Art).
+
 ## `metapi.getPost(ident, key, options, callback)`
 Retrieves and caches a post from the metasmoke API.
 
